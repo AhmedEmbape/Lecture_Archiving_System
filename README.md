@@ -1,4 +1,4 @@
-@@ -0,0 +1,187 @@
+
 #  Smart Lecture Archiving System
 
 An automated pipeline designed to transform long, noisy lecture videos into organized, high-quality study materials.  
